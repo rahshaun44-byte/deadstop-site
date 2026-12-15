@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Deadstop: policy, journal and approvals for AI agent tool calls</title>
-<meta name="claude:search" content="Draft product page for Deadstop, a local tool that sits between an AI agent and the tools it calls. It explains what the tool blocks, records and detects, shows a recorded terminal demo, lists its limits plainly, and ends with a pilot-interest section. Plain light layout with cards, a dark code block and an amber limits box.">
+<meta name="claude:search" content="Product page for Deadstop, a local tool that sits between an AI agent and the tools it calls. It explains what the tool blocks, records and detects, shows a recorded terminal demo, lists its limits plainly, and describes the policy pack and setup service.">
 <style>
   :root { --ink:#1b1f24; --muted:#59636e; --line:#d8dee4; --bg:#fbfbfa; --accent:#1f5f8b; --code:#0f1419; }
   * { box-sizing:border-box; }
@@ -74,7 +74,7 @@
       refused, checked by name when the call is decided.</div>
     <div class="card"><b>Works with Claude Code</b>Its built-in tools go through the same policy,
       approvals and journal-first rule, for calls Claude Code passes to hooks, with the hook
-      registered to block on failure. Your Claude Code permissions still apply.</div>
+      registered to block on failure. Your Claude Code permissions still apply. Tested with Claude Code only.</div>
   </div>
   <p class="small">Works with standard MCP clients and servers over stdio. Detects broken or
   partially edited journal entries. Concurrent writers can't fork the journal. Rejects checkpoints
@@ -164,9 +164,9 @@ DEMO PASSED</pre>
 
   <h2>Or set it up yourself</h2>
   <div class="cta">
-    <p><strong>Policy pack: Claude Code rollout baseline v1.0.1, $49.</strong> A ready-made
+    <p><strong>Policy pack: Claude Code rollout baseline v1.0.2, $49.</strong> A ready-made
     Deadstop policy and README for Claude Code, delivered by email within one business day.
-    Configuration only. Live-checked on Claude Code 2.1.346; its limits are listed in the README.
+    Configuration only. Live-checked on Claude Code 2.1.347; its limits are listed in the README.
     Refund on request within 14 days.</p>
     <p><a class="button" href="https://buy.stripe.com/14AcN5dr9g7P22hcfPgIo08">Buy the pack ($49)</a></p>
   </div>
